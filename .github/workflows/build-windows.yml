@@ -2,6 +2,17 @@ name: Build Problem 2 Windows App
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'index.html'
+      - 'package.json'
+      - 'electron/**'
+      - 'vite.config.js'
+      - 'tailwind.config.js'
+      - 'postcss.config.js'
+      - '.github/workflows/build-windows.yml'
 
 permissions:
   contents: read
