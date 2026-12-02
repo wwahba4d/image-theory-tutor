@@ -1,0 +1,1 @@
+Trigger file. Build configuration now uses --publish never so GitHub Actions can upload EXE artifacts without a personal access token.
