@@ -953,7 +953,7 @@ const FullSolutionModal = ({ isOpen, onClose }) => {
                 Complete Verified Solution
               </h2>
               <p className="text-xs text-indigo-200">
-                COMM701 – Tutorial 8, Problem 2 (Image Theory)
+                Image Theory: A Dipole Above a Conducting Plane
               </p>
             </div>
           </div>
@@ -1098,7 +1098,7 @@ const StageProblemUnderstanding = ({ onComplete }) => {
       <div className="rounded-2xl bg-gradient-to-br from-indigo-950 to-slate-900 text-white p-5 sm:p-7 shadow-md">
         <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-indigo-500/25 text-indigo-200 border border-indigo-400/30 mb-3">
           <BookOpen className="w-3.5 h-3.5" />
-          Tutorial 8 – Problem 2 (Original Statement)
+          Problem Statement
         </div>
         <p className="text-base sm:text-xl font-medium leading-relaxed text-white">
           &ldquo;A z-oriented dipole is placed on the z-axis above an infinite conducting plane lying in the xy-plane. Find the total electric field radiated from this configuration at the observation point{' '}
@@ -1192,15 +1192,15 @@ const StageProblemUnderstanding = ({ onComplete }) => {
         </div>
       </div>
 
-      {/* Source Authority Transparency Note (Flagging Tutorial 8 Slide 5 typo) */}
+      {/* Source Authority Transparency Note (flagging a typo in the source notes) */}
       <div className="rounded-xl bg-amber-50 border border-amber-200 p-4 flex items-start gap-3">
         <Info className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
         <div className="text-xs sm:text-sm text-amber-950 leading-relaxed">
-          <strong className="block mb-0.5">Course Reference Note (Tutorial 8 Slides 3 &amp; 5):</strong>
-          The problem statement does not explicitly name the dipole&apos;s height, and Slide 5 briefly writes{' '}
+          <strong className="block mb-0.5">Source Note:</strong>
+          The problem statement does not explicitly name the dipole&apos;s height, and the source notes briefly write{' '}
           <MathWrap><Sub base="r" sub="1" /> = <V>r</V> − <V>z</V><Op className="ml-0.5">cos</Op><Op>θ</Op></MathWrap> and{' '}
           <MathWrap><Sub base="r" sub="2" /> = <V>r</V> + <V>z</V><Op className="ml-0.5">cos</Op><Op>θ</Op></MathWrap> before switching back to{' '}
-          <MathWrap><V>h</V></MathWrap> in the final exponential <MathWrap><Exp power={<><Op>±</Op><V>j</V><V>k</V><V>h</V><Op className="ml-0.5">cos</Op><Op>θ</Op></>} /></MathWrap> and <MathWrap><Op>cos</Op>(<V>k</V><V>h</V><Op className="ml-0.5">cos</Op><Op>θ</Op>)</MathWrap>. Following Slide 3 and the verified solution, we use <MathWrap><V>h</V></MathWrap> consistently for the height above the xy-plane so there is no confusion with the z-axis itself.
+          <MathWrap><V>h</V></MathWrap> in the final exponential <MathWrap><Exp power={<><Op>±</Op><V>j</V><V>k</V><V>h</V><Op className="ml-0.5">cos</Op><Op>θ</Op></>} /></MathWrap> and <MathWrap><Op>cos</Op>(<V>k</V><V>h</V><Op className="ml-0.5">cos</Op><Op>θ</Op>)</MathWrap>. Following the source notes and the verified solution, we use <MathWrap><V>h</V></MathWrap> consistently for the height above the xy-plane so there is no confusion with the z-axis itself.
         </div>
       </div>
 
@@ -1210,7 +1210,7 @@ const StageProblemUnderstanding = ({ onComplete }) => {
           How to Spot an Image Theory Problem in an Exam
         </h3>
         <p className="text-sm text-slate-600 mb-3">
-          Whenever you see these <strong>trigger phrases</strong> in a COMM701 quiz or exam, immediately think <strong>Image Theory</strong>:
+          Whenever you see these <strong>trigger phrases</strong> in a quiz or exam, immediately think <strong>Image Theory</strong>:
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
@@ -1268,7 +1268,7 @@ const StageMethodSelection = ({ onComplete }) => {
           Why Do We Use Image Theory?
         </h3>
         <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-4">
-          Calculating electromagnetic reflections directly off an infinite conducting plane is messy. <strong>Image Theory</strong> (Tutorial 8, Slide 3) gives us a clean shortcut:
+          Calculating electromagnetic reflections directly off an infinite conducting plane is messy. <strong>Image Theory</strong> (from the standard treatment) gives us a clean shortcut:
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3 items-center">
@@ -1300,7 +1300,7 @@ const StageMethodSelection = ({ onComplete }) => {
           The Most Crucial Decision: Add (<MathWrap>+</MathWrap>) or Subtract (<MathWrap>−</MathWrap>)?
         </h3>
         <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-4">
-          In Image Theory, the direction of the <strong>image current</strong> depends entirely on whether the antenna is <strong>normal (perpendicular)</strong> or <strong>parallel</strong> to the conducting plane. Compare the two cases from Tutorial 8 Slide 3 below:
+          In Image Theory, the direction of the <strong>image current</strong> depends entirely on whether the antenna is <strong>normal (perpendicular)</strong> or <strong>parallel</strong> to the conducting plane. Compare the two cases below:
         </p>
 
         {/* Interactive Comparison Tabs */}
@@ -1316,7 +1316,7 @@ const StageMethodSelection = ({ onComplete }) => {
           >
             <div className="flex items-center justify-between mb-1">
               <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-600 text-white">
-                Our Problem (Problem 2)
+                Our Problem
               </span>
               {selectedRule === 'normal' && <CheckCircle2 className="w-5 h-5 text-emerald-600" />}
             </div>
@@ -1404,19 +1404,19 @@ const StageMethodSelection = ({ onComplete }) => {
               <text x="46" y="152" fontSize="11" fill="#b45309" fontWeight="700">Image I (−y)</text>
             </svg>
             <div className="space-y-2 text-sm text-slate-700">
-              <div className="font-bold text-slate-900">Why we do NOT subtract in Problem 2:</div>
+              <div className="font-bold text-slate-900">Why we do NOT subtract here:</div>
               <p className="leading-relaxed">
                 Subtraction (<MathWrap><Sub base="E" sub="1θ" /> − <Sub base="E" sub="2θ" /></MathWrap>) ONLY happens when the dipole is <strong>parallel (horizontal)</strong> to the conducting plane, because reflecting the opposite end charges reverses the direction of positive charge transport (and thus reverses the horizontal conventional current).
               </p>
               <p className="text-xs text-slate-500">
-                In Problem 2, our dipole is <strong>z-oriented (vertical / normal)</strong>, so always use <strong>addition (+)</strong>!
+                Here, our dipole is <strong>z-oriented (vertical / normal)</strong>, so always use <strong>addition (+)</strong>!
               </p>
             </div>
           </div>
         )}
 
         <QuickCheck
-          question="Why do we write E_tθ = E_1θ + E_2θ (addition) instead of E_1θ − E_2θ (subtraction) for Problem 2?"
+          question="Why do we write E_tθ = E_1θ + E_2θ (addition) instead of E_1θ − E_2θ (subtraction) for this problem?"
           options={[
             'Because electric fields are always added in every Image Theory problem.',
             'Because the z-oriented dipole is perpendicular (normal) to the xy conducting plane, so its image has the SAME current direction.',
@@ -1561,7 +1561,7 @@ const StageStepByStep = ({ onComplete }) => {
     {
       title: 'Step 2: Recall the Elementary Dipole Far-Field Equation',
       goal: 'Start from the standard far-field equation for one z-oriented dipole.',
-      hint: 'In COMM701 Tutorial 8, the far-field electric field of a single elementary z-oriented dipole at the origin has amplitude (j k η I L / 4πr), propagation phase e^(−jkr), and polar angle factor sin θ.'
+      hint: 'In the standard treatment, the far-field electric field of a single elementary z-oriented dipole at the origin has amplitude (j k η I L / 4πr), propagation phase e^(−jkr), and polar angle factor sin θ.'
     },
     {
       title: 'Step 3: Write Separate Expressions for Real (E_1θ) and Image (E_2θ)',
@@ -1730,7 +1730,7 @@ const StageStepByStep = ({ onComplete }) => {
                   <Sub base="E" sub="θ" /> <Op className="mx-2">=</Op> <DipolePrefix /> <Exp power={<><Op>−</Op><V>j</V><V>k</V><V>r</V></>} /> <Op className="ml-1">sin</Op><Op>θ</Op>
                 </MathWrap>
                 <p>
-                  <strong>What we are doing:</strong> Writing the standard far-field electric field formula for a single elementary z-oriented dipole (from Tutorial 8, Slides 3 &amp; 5).
+                  <strong>What we are doing:</strong> Writing the standard far-field electric field formula for a single elementary z-oriented dipole (from the standard treatment).
                 </p>
 
                 {/* Mathematical Conventions & Assumptions Clarification */}
@@ -2052,7 +2052,7 @@ const StageStepByStep = ({ onComplete }) => {
                     </span>
                   </div>
                   <p className="text-xs text-slate-500 pt-1">
-                    Note: Writing <MathWrap>2<Op className="ml-0.5">sin</Op><Op>θ</Op><Op className="ml-0.5">cos</Op>(<V>k</V><V>h</V><Op className="ml-0.5">cos</Op><Op>θ</Op>)</MathWrap> and <MathWrap><Op>sin</Op><Op>θ</Op> · 2<Op className="ml-0.5">cos</Op>(<V>k</V><V>h</V><Op className="ml-0.5">cos</Op><Op>θ</Op>)</MathWrap> (Tutorial 8 Slide 5) are algebraically identical!
+                    Note: Writing <MathWrap>2<Op className="ml-0.5">sin</Op><Op>θ</Op><Op className="ml-0.5">cos</Op>(<V>k</V><V>h</V><Op className="ml-0.5">cos</Op><Op>θ</Op>)</MathWrap> and <MathWrap><Op>sin</Op><Op>θ</Op> · 2<Op className="ml-0.5">cos</Op>(<V>k</V><V>h</V><Op className="ml-0.5">cos</Op><Op>θ</Op>)</MathWrap> (as written in the source notes) are algebraically identical!
                   </p>
                 </div>
 
@@ -2150,7 +2150,7 @@ const StageExamPrep = () => {
     },
     {
       mistake: 'Mixing up z and h in the final answer',
-      why: 'Tutorial 8 Slide 5 accidentally writes z in r₁ = r − z cos θ and then h in cos(kh cos θ). Write h cleanly from start to finish for the dipole height.'
+      why: 'The source notes accidentally write z in r₁ = r − z cos θ and then h in cos(kh cos θ). Write h cleanly from start to finish for the dipole height.'
     }
   ];
 
@@ -2322,7 +2322,7 @@ const StageFinalQuiz = ({ onNavigateStage }) => {
       reviewStage: 3,
       reviewLabel: 'Stage 4: Step 4 (Far-Field)',
       prompt:
-        'Which pair of far-field approximations is mathematically valid for Tutorial 8 – Problem 2?',
+        'Which pair of far-field approximations is mathematically valid for this problem?',
       options: [
         'Amplitude: r₁ = r − h cos θ, r₂ = r + h cos θ; Phase: r₁ ≈ r₂ ≈ r',
         'Amplitude & Phase both use r₁ ≈ r₂ ≈ r and θ₁ ≈ θ₂ ≈ θ',
@@ -2414,7 +2414,7 @@ const StageFinalQuiz = ({ onNavigateStage }) => {
               Final Quiz Readiness Check
             </h3>
             <p className="text-sm text-slate-600 mt-1">
-              Answer all 5 questions to verify you can reproduce Tutorial 8 – Problem 2 from memory on your quiz.
+              Answer all 5 questions to verify you can reproduce this problem from memory on your quiz.
             </p>
           </div>
           <div className="text-sm font-semibold px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700">
@@ -2518,7 +2518,7 @@ const StageFinalQuiz = ({ onNavigateStage }) => {
               </div>
               <p className="text-sm text-indigo-200 mt-1">
                 {score === 5
-                  ? 'Excellent! You have mastered Tutorial 8 – Problem 2 and are ready to write it cleanly on the quiz.'
+                  ? 'Excellent! You have mastered this problem and are ready to write it cleanly on the quiz.'
                   : score >= 3
                   ? 'Good progress! Review the questions you missed using the links above, then retake the quiz once more.'
                   : 'Take 10 minutes to walk through Stage 4 (Step-by-Step Derivation) and the Exam Prep sheet, then try again.'}
@@ -2623,10 +2623,10 @@ export default function App() {
           <div className="min-w-0">
             <div className="flex items-center gap-2">
               <span className="px-2 py-0.5 rounded bg-indigo-600 text-white text-xs font-bold tracking-wide">
-                COMM701
+                IMAGE THEORY
               </span>
               <h1 className="text-sm sm:text-base font-bold text-slate-900 truncate">
-                Tutorial 8 – Problem 2: Image Theory Tutor
+                Image Theory Tutor
               </h1>
             </div>
             <div className="flex items-center gap-2 mt-1.5">
@@ -2741,7 +2741,7 @@ export default function App() {
 
       {/* Footer */}
       <footer className="py-4 px-4 border-t border-slate-200 bg-white text-center text-xs text-slate-500">
-        COMM701 Interactive Problem-Solving Pilot • Scope: Tutorial 8 – Problem 2 (Image Theory)
+        Interactive Problem-Solving Tutor • Scope: Image Theory
       </footer>
 
       {/* Always-Accessible Complete Solution Modal */}
