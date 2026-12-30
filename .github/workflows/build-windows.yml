@@ -1,4 +1,4 @@
-name: Build Problem 2 Windows App
+name: Build Windows App
 
 on:
   workflow_dispatch:
@@ -34,7 +34,7 @@ jobs:
       - name: Upload Windows builds
         uses: actions/upload-artifact@v4
         with:
-          name: Problem-2-Windows
+          name: image-theory-tutor-windows
           path: |
             release/*.exe
             release/*.blockmap
