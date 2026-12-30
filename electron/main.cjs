@@ -7,7 +7,7 @@ function createWindow() {
     height: 900,
     minWidth: 900,
     minHeight: 650,
-    title: 'Problem 2 - Image Theory Tutor',
+    title: 'Image Theory Tutor',
     backgroundColor: '#f8fafc',
     autoHideMenuBar: true,
     webPreferences: {
@@ -42,3 +42,4 @@ app.whenReady().then(() => {
 app.on('window-all-closed', () => {
   if (process.platform !== 'darwin') app.quit();
 });
+
