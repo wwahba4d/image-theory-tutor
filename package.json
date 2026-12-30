@@ -48,14 +48,14 @@
       ]
     },
     "nsis": {
-      "artifactName": "Problem_2_Setup.${ext}",
+      "artifactName": "Image Theory Tutor Setup.${ext}",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
     },
     "portable": {
-      "artifactName": "Problem_2.exe"
+      "artifactName": "Image Theory Tutor.exe"
     },
     "publish": null
   }
